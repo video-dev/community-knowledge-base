@@ -12,6 +12,8 @@
 
 * https://github.com/andrewx-bu/mp4analyzer | MP4 analyzer with CLI and Qt GUI, featuring box tree views and optional per-frame analysis.
 
+* https://github.com/Leonezz/media-server | YAMS Analyzer inspects MP4 and fragmented MP4 recordings on the desktop. Its `yams-probe` CLI can inspect a media segment with a separate initialization file.
+
 * https://github.com/amarghosh/mp4viewer | ISO base media file viewer in Python (CLI). Semantic text output to shell & GTK-based GUI view mode.
 
 * https://www.ffmpeg.org/ | The classic and well-known. Includes `ffprobe` tool, useful to quickly gather details on media container internals.
